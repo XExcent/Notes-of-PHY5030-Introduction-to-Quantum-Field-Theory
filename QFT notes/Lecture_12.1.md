@@ -18,13 +18,13 @@ source: "课堂板书"
 
 本节先回顾精确传播子、自能和两点函数的反项，再给出维数正则化的规则以及把发散写成 $\varepsilon$ 的 Laurent 级数时要用的两个展开公式。随后在 $\phi^4$ 理论中用维数正则化算出一圈自能，把 $1/\varepsilon$ 发散分离出来，并用 $\delta_m$ 将其抵消。抵消后剩下的有限常数可以任意选取，这就是重整化方案的任意性；板书据此比较了 MS 与 $\overline{\rm MS}$ 两种方案。最后从物理质量与 $\mu$ 无关这一要求出发，推出质量参数随 $\mu$ 的跑动和质量的反常量纲，并开始讨论 $\mu$ 的物理含义。
 
-# 1. 上节回顾
+# 01. 上节回顾
 
-对应图片：1
+对应图片：01
 
 ## 板书整理
 
-![[Picture/12.1/1.jpg]]
+![[Picture/12.1/01.jpg]]
 
 板书首先提醒：**周五没有课**（Reminder: no class on Friday）。
 
@@ -70,13 +70,13 @@ $$
 
 这里沿用 Lecture 11.2 的记号：$\delta_\phi=Z_\phi-1$，$\delta_m=Z_m-1$。反项顶点本身是 1PI，因此会和圈图一起出现在 $i\Sigma$ 中。本节的工作就是在一个具体的理论里算出圈图部分，再确定反项应取什么值。
 
-# 2. 维数正则化与 Laurent 展开公式
+# 02. 维数正则化与 Laurent 展开公式
 
-对应图片：2
+对应图片：02
 
 ## 板书整理
 
-![[Picture/12.1/2.jpg]]
+![[Picture/12.1/02.jpg]]
 
 **维数正则化（Dimensional regularization）：**
 
@@ -117,13 +117,13 @@ $$
 
 维数正则化把四维积分换成 $d$ 维积分，同时给耦合常数配上 $\mu$ 的幂次，使 $d$ 维中的新耦合 $g$ 仍保持四维时的质量量纲（Lecture 11.2 中已推导）。$\Gamma$ 函数在非正整数处有单极点，第二个公式给出 $\Gamma(-n+a\varepsilon)$ 在极点附近的展开：$1/(a\varepsilon)$ 就是紫外发散在维数正则化中的表现，$-\gamma+H_n$ 是紧随其后的有限部分。第一个公式用来展开 $\mu^\varepsilon$、$m^{-\varepsilon}$ 这类因子。
 
-# 3. φ⁴ 理论的一圈自能
+# 03. φ⁴ 理论的一圈自能
 
-对应图片：3、4、5
+对应图片：03、04、05
 
 ## 板书整理
 
-![[Picture/12.1/3.jpg]]
+![[Picture/12.1/03.jpg]]
 
 **$\phi^4$ 理论中的自能（Self-energy in $\phi^4$ theory）：**
 
@@ -185,19 +185,19 @@ $$
 > [!warning]
 > **板书检查提醒**
 >
-> 位置：图 3，最后一行代入 $d=4-\varepsilon$ 之后的蓝色表达式。
+> 位置：图 03，最后一行代入 $d=4-\varepsilon$ 之后的蓝色表达式。
 >
 > 板书内容：$\dfrac{i}{(4\pi)^{d/2}}\dfrac{1}{(m^2)^{1-d/2}}\cdots=\dfrac{m^2}{(4\pi)^2}\cdot\dfrac{(4\pi)^{\varepsilon/2}}{m^\varepsilon}\cdot\Gamma\!\left(-1+\dfrac\varepsilon2\right)$
 >
 > 检查结果：等号右边疑似漏写了左边的因子 $i$。
 >
-> 说明：代入 $d=4-\varepsilon$ 只改变 $(4\pi)$、$m^2$ 的幂次和 $\Gamma$ 的宗量，不会消去 $i$。图 4 第一行的前置因子 $\dfrac{im^2}{(4\pi)^2}$ 又带上了 $i$，与左边一致。
+> 说明：代入 $d=4-\varepsilon$ 只改变 $(4\pi)$、$m^2$ 的幂次和 $\Gamma$ 的宗量，不会消去 $i$。图 04 第一行的前置因子 $\dfrac{im^2}{(4\pi)^2}$ 又带上了 $i$，与左边一致。
 >
 > 注意：以上为检查提示，未修改原板书内容。
 
-![[Picture/12.1/4.jpg]]
+![[Picture/12.1/04.jpg]]
 
-图 3 右侧的蓝线连到图 4 左侧，表示下面的展开接着上面的积分结果。利用图 2 的两个公式（$A=4\pi/m^2$、$a=\tfrac12$；$n=1$、$a=\tfrac12$）：
+图 03 右侧的蓝线连到图 04 左侧，表示下面的展开接着上面的积分结果。利用图 02 的两个公式（$A=4\pi/m^2$、$a=\tfrac12$；$n=1$、$a=\tfrac12$）：
 
 $$
 =\frac{im^2}{(4\pi)^2}
@@ -236,17 +236,17 @@ $$
 > [!warning]
 > **板书检查提醒**
 >
-> 位置：图 4，第三、四行 $i\Sigma(p^2)$ 的前置因子。
+> 位置：图 04，第三、四行 $i\Sigma(p^2)$ 的前置因子。
 >
 > 板书内容：$i\Sigma(p^2)=\dfrac{im^2}{(4\pi)^2}(1+\varepsilon\log\mu)(\cdots)$，下一行同样为 $\dfrac{im^2}{(4\pi)^2}[\cdots]$。
 >
 > 检查结果：此处疑似漏写耦合常数 $\lambda$。
 >
-> 说明：图 3 中积分前的系数为 $-\dfrac\lambda2\mu^\varepsilon$，乘以积分结果 $-\dfrac{im^2}{(4\pi)^2}[\cdots]$ 后应得 $\dfrac{i\lambda m^2}{(4\pi)^2}\cdot\dfrac12[\cdots]$。图 5 的前置因子写作 $\dfrac{i\lambda m^2}{(4\pi)^2}$，含有 $\lambda$。
+> 说明：图 03 中积分前的系数为 $-\dfrac\lambda2\mu^\varepsilon$，乘以积分结果 $-\dfrac{im^2}{(4\pi)^2}[\cdots]$ 后应得 $\dfrac{i\lambda m^2}{(4\pi)^2}\cdot\dfrac12[\cdots]$。图 05 的前置因子写作 $\dfrac{i\lambda m^2}{(4\pi)^2}$，含有 $\lambda$。
 >
 > 注意：以上为检查提示，未修改原板书内容。
 
-![[Picture/12.1/5.jpg]]
+![[Picture/12.1/05.jpg]]
 
 合并对数项，$-\frac{\gamma-1}{2}=-\frac\gamma2+\frac12$：
 
@@ -270,15 +270,15 @@ $$
 
 一圈图是“蝌蚪图”：一条内线从同一个 $\phi^4$ 顶点出发又回到该顶点，交换圈的两端不改变图，故对称因子为 $2$。圈积分不依赖外动量 $p$，所以圈图对 $\Sigma$ 的贡献是常数。$\varepsilon\to0$ 时 $\Gamma(-1+\varepsilon/2)$ 的极点给出 $1/\varepsilon$ 发散；$\mu^\varepsilon$ 和 $(4\pi/m^2)^{\varepsilon/2}$ 乘上这个极点后留下有限的对数项。$\log\mu$ 与 $\log(1/m)$ 合成无量纲的 $\log(\mu/m)$，$\tilde\mu$ 则把常数 $\sqrt{4\pi}e^{-\gamma/2}$ 吸收进对数的宗量里。
 
-# 4. 抵消发散与重整化方案的任意性
+# 04. 抵消发散与重整化方案的任意性
 
-对应图片：5、6
+对应图片：05、06
 
 ## 板书整理
 
-图 5 末尾写道：现在可以通过适当选择 $\delta_\phi,\delta_m$ 来抵消发散 $\frac1\varepsilon$（We can now cancel the divergence $\frac1\varepsilon$ with a suitable choice of $\delta_\phi,\delta_m$）：
+图 05 末尾写道：现在可以通过适当选择 $\delta_\phi,\delta_m$ 来抵消发散 $\frac1\varepsilon$（We can now cancel the divergence $\frac1\varepsilon$ with a suitable choice of $\delta_\phi,\delta_m$）：
 
-![[Picture/12.1/6.jpg]]
+![[Picture/12.1/06.jpg]]
 
 $$
 \longrightarrow\quad
@@ -297,13 +297,13 @@ $$
 
 $\delta_m$ 的发散部分由 $\dfrac{i\lambda m^2}{16\pi^2}\cdot\dfrac1\varepsilon-i\delta_m m^2=0$ 得到。圈图贡献与 $p^2$ 无关，所以在这一阶 $\delta_\phi$ 不需要发散部分。只要求消去 $1/\varepsilon$，并不能确定 $\delta_\phi,\delta_m$ 中的有限部分；不同的取法就是不同的重整化方案。
 
-# 5. MS 与 $\overline{\rm MS}$ 方案
+# 05. MS 与 $\overline{\rm MS}$ 方案
 
-对应图片：7、8、9
+对应图片：07、08、09
 
 ## 板书整理
 
-![[Picture/12.1/7.jpg]]
+![[Picture/12.1/07.jpg]]
 
 **最小减除（Minimal subtraction，MS）：** 选择有限项 $=0$（Choose finite terms $=0$）。
 
@@ -318,7 +318,7 @@ $$
 
 **修正的最小减除（Modified minimal subtraction，$\overline{\rm MS}$）：** 选择有限项，使其抵消结果中任何正比于 $\log\sqrt{4\pi}\,e^{-\gamma/2}$ 的项（Choose finite terms to cancel any $\propto\log\sqrt{4\pi}\,e^{-\gamma/2}$ in the result）。
 
-![[Picture/12.1/8.jpg]]
+![[Picture/12.1/08.jpg]]
 
 $$
 \longrightarrow\quad
@@ -339,17 +339,17 @@ $$
 \Sigma^{(\overline{\rm MS})}(p^2)=\frac{\lambda m^2}{(4\pi)^2}\left[\log\frac{\mu}{m}+\frac12\right]+\mathcal O(\lambda^2).
 $$
 
-![[Picture/12.1/9.jpg]]
+![[Picture/12.1/09.jpg]]
 
 即 MS 与 $\overline{\rm MS}$ 的结果等价，区别仅在于选用 $\mu$ 还是 $\tilde\mu$（i.e. the results in MS and $\overline{\rm MS}$ are equivalent, the difference being only in the choice of $\mu$ vs. $\tilde\mu$）。
 
 ## 解释
 
-把 $\delta_m$ 代回图 5 的结果：MS 只减去 $1/\varepsilon$，$\log(\tilde\mu/m)$ 原样留下；$\overline{\rm MS}$ 额外减去 $\log(\sqrt{4\pi}e^{-\gamma/2})$，由 $\log(\tilde\mu/m)=\log(\sqrt{4\pi}e^{-\gamma/2})+\log(\mu/m)$，剩下 $\log(\mu/m)$。两个结果形式相同，把一个方案中的 $\tilde\mu$ 换成另一个方案中的 $\mu$ 即可互相转换。这里已取 $\varepsilon\to0$，丢掉了 $\mathcal O(\varepsilon)$ 项。
+把 $\delta_m$ 代回图 05 的结果：MS 只减去 $1/\varepsilon$，$\log(\tilde\mu/m)$ 原样留下；$\overline{\rm MS}$ 额外减去 $\log(\sqrt{4\pi}e^{-\gamma/2})$，由 $\log(\tilde\mu/m)=\log(\sqrt{4\pi}e^{-\gamma/2})+\log(\mu/m)$，剩下 $\log(\mu/m)$。两个结果形式相同，把一个方案中的 $\tilde\mu$ 换成另一个方案中的 $\mu$ 即可互相转换。这里已取 $\varepsilon\to0$，丢掉了 $\mathcal O(\varepsilon)$ 项。
 
-# 6. 重整化条件与物理质量
+# 06. 重整化条件与物理质量
 
-对应图片：9
+对应图片：09
 
 ## 板书整理
 
@@ -370,13 +370,13 @@ $$
 
 两个条件来自 Lecture 11.2：极点位置给出 $m^2=m_{\rm ph}^2+\Sigma(-m_{\rm ph}^2)$，留数条件给出 $\Sigma'(-m_{\rm ph}^2)=0$。一圈自能与 $p^2$ 无关，导数为零，留数条件自动满足。在 $\overline{\rm MS}$ 中反项已经由方案确定，极点条件就用来从拉格朗日量参数 $m$ 和 $\mu$ 算出物理质量 $m_{\rm ph}$。
 
-# 7. 反常量纲与重整化群跑动
+# 07. 反常量纲与重整化群跑动
 
-对应图片：9、10、11、12
+对应图片：09、10、11、12
 
 ## 板书整理
 
-图 9 下方开始新的一部分：**反常量纲（Anomalous dimension）**。
+图 09 下方开始新的一部分：**反常量纲（Anomalous dimension）**。
 
 重整化标度 $\mu$ 不是物理的，所以**可观测量**（板书加下划线）
 
@@ -394,8 +394,8 @@ $$
 
 红笔注明 $c$、$c'$ 为某些常数（some constants），并在右侧写下两条说明：
 
-- note 1：由量纲分析（by dimensional analysis），$\dfrac{dm}{d\log\mu}\propto m$。
-- note 2：跑动只在相互作用理论中出现（running only happens in the interacting theory），$\dfrac{dm}{d\log\mu}\propto\lambda+\dots$
+- note 01：由量纲分析（by dimensional analysis），$\dfrac{dm}{d\log\mu}\propto m$。
+- note 02：跑动只在相互作用理论中出现（running only happens in the interacting theory），$\dfrac{dm}{d\log\mu}\propto\lambda+\dots$
 
 ![[Picture/12.1/11.jpg]]
 
@@ -451,7 +451,7 @@ $$
 
 $m_{\rm ph}$ 是可观测量，必须与 $\mu$ 无关；而 $m_{\rm ph}^2$ 的表达式里显含 $\log\mu$，这一依赖只能由 $m$（以及 $\lambda$）随 $\mu$ 的变化来抵消。在一阶精度下，对 $\log\mu$ 求导得到 $2\gamma_m=\lambda/(16\pi^2)$，即 $\gamma_m=\lambda/(32\pi^2)$。$\gamma_m$ 通过 $\lambda(\mu)$ 间接依赖于 $\mu$，这就是红字“一般也可能依赖于 $\mu$”的含义。把 $\gamma_m$ 当作常数时，解是幂律；$m_0$ 是质量在参考标度 $\mu_0$ 处的值，两者合起来只相当于一个积分常数。
 
-# 8. μ 的物理诠释
+# 08. μ 的物理诠释
 
 对应图片：13
 
@@ -512,4 +512,4 @@ $m_{\rm ph}$ 与 $\mu$ 无关 $\Rightarrow$ $m,\lambda$ 随 $\mu$ 跑动，质�
 
 # 板书完整性与数学检查
 
-图 1 至图 13 编号连续，均在对应段落附有原图；图 3 右侧蓝线与图 4 左侧蓝线的衔接已按同一推导连续整理。图 3 代入 $d=4-\varepsilon$ 后疑似漏写因子 $i$，图 4 第三、四行疑似漏写 $\lambda$，均已在原式旁标注。图 11 中被并入 $\mathcal O(\lambda^2)$ 的项和图 12 显式解所用的近似已用注释说明。图 13 的板书在句中结束，按原样保留。
+图 01 至图 13 编号连续，均在对应段落附有原图；图 03 右侧蓝线与图 04 左侧蓝线的衔接已按同一推导连续整理。图 03 代入 $d=4-\varepsilon$ 后疑似漏写因子 $i$，图 04 第三、四行疑似漏写 $\lambda$，均已在原式旁标注。图 11 中被并入 $\mathcal O(\lambda^2)$ 的项和图 12 显式解所用的近似已用注释说明。图 13 的板书在句中结束，按原样保留。

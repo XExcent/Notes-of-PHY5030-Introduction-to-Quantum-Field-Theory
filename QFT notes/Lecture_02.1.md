@@ -1,5 +1,5 @@
 ---
-title: "量子场论导论 Lecture 2.1"
+title: "量子场论导论 Lecture 02.1"
 date: 2026-09-23
 tags:
   - 量子场论导论
@@ -9,25 +9,25 @@ tags:
 source: "课堂板书"
 ---
 
-# Lecture 2.1: 洛伦兹变换、洛伦兹场与场的表示
+# Lecture 02.1: 洛伦兹变换、洛伦兹场与场的表示
 
 ## 本节内容概览
 
 本节从上节的闵可夫斯基度规和洛伦兹变换出发，先整理行列式、proper/ improper 以及 orthochronous 的分类。随后引入无穷小洛伦兹变换，得到生成元矩阵的反对称性，并数出三维旋转与 boost 一共六个独立参数。板书接着介绍 Poincaré 群和标量、矢量、协矢量及张量场的变换规律，说明指标收缩给出洛伦兹标量，并以 Klein–Gordon、Gauss 和 Maxwell 方程为例。最后提出相对论性基本方程的洛伦兹不变性公设，并引入 Hilbert 空间上的幺正表示 $U(\Lambda)$。
 
-# 1. 洛伦兹变换的回顾与分类
+# 01. 洛伦兹变换的回顾与分类
 
 对应图片：
 
-- 1
-- 2
-- 3
-- 4
-- 5
+- 01
+- 02
+- 03
+- 04
+- 05
 
 ## 板书整理
 
-![[Picture/2.1/1.jpg]]
+![[Picture/02.1/01.jpg]]
 
 ### 上节回顾
 
@@ -55,7 +55,7 @@ $$
 V^{\mu}=g^{\mu\nu}V_{\nu}.
 $$
 
-![[Picture/2.1/2.jpg]]
+![[Picture/02.1/02.jpg]]
 
 ### 混合指标与逆矩阵
 
@@ -104,7 +104,7 @@ $$
 (\det\Lambda)^2=1.
 $$
 
-![[Picture/2.1/3.jpg]]
+![[Picture/02.1/03.jpg]]
 
 因此
 
@@ -167,7 +167,7 @@ $$
 \text{non-orthochronous}.
 $$
 
-![[Picture/2.1/4.jpg]]
+![[Picture/02.1/04.jpg]]
 
 ### 正常洛伦兹群
 
@@ -177,7 +177,7 @@ $$
 SO^+(3,1).
 $$
 
-![[Picture/2.1/5.jpg]]
+![[Picture/02.1/05.jpg]]
 
 该子群是一个连续的 Lie group。若
 
@@ -191,17 +191,17 @@ $$
 
 $O(3,1)$ 保持闵可夫斯基度规，但可能同时改变空间取向或时间方向。$\det\Lambda=+1$ 选出 proper 变换；$\Lambda^0{}_0\ge1$ 选出保持未来时间方向的 orthochronous 变换。两项条件同时满足时得到物理中最常用的 $SO^+(3,1)$。
 
-# 2. 无穷小变换与洛伦兹群的参数
+# 02. 无穷小变换与洛伦兹群的参数
 
 对应图片：
 
-- 6
-- 7
-- 8
+- 06
+- 07
+- 08
 
 ## 板书整理
 
-![[Picture/2.1/6.jpg]]
+![[Picture/02.1/06.jpg]]
 
 在单位元附近写无穷小变换：
 
@@ -234,7 +234,7 @@ $$
 \end{aligned}
 $$
 
-![[Picture/2.1/7.jpg]]
+![[Picture/02.1/07.jpg]]
 
 洛伦兹条件给出
 
@@ -250,7 +250,7 @@ $$
 \boxed{\Omega_{\mu\rho}=-\Omega_{\rho\mu}}.
 $$
 
-![[Picture/2.1/8.jpg]]
+![[Picture/02.1/08.jpg]]
 
 因此 $\Omega_{\mu\nu}$ 是一个 $4\times4$ 的反对称矩阵，只有
 
@@ -269,23 +269,23 @@ $$
 
 反对称性是无穷小洛伦兹条件的一阶形式。六个独立生成方向对应三维空间中的三个旋转和三个 boost；有限洛伦兹变换可由这些无穷小变换连续生成。
 
-# 3. Improper 变换、Poincaré 群与 Lorentz fields
+# 03. Improper 变换、Poincaré 群与 Lorentz fields
 
 对应图片：
 
-- 9
+- 09
 - 10
 
 ## 板书整理
 
-![[Picture/2.1/9.jpg]]
+![[Picture/02.1/09.jpg]]
 
 ### Improper transformations
 
 板书指出 improper transformations 只增加两个离散的独立变换：
 
-1. parity transformation $P$（空间反演）；
-2. time-reversal transformation $T$（时间反演）。
+01. parity transformation $P$（空间反演）；
+02. time-reversal transformation $T$（时间反演）。
 
 通常可写为
 
@@ -312,7 +312,7 @@ $$
 
 其中 $C^{\mu}$ 是 constant vector。
 
-![[Picture/2.1/10.jpg]]
+![[Picture/02.1/10.jpg]]
 
 ### Lorentz fields
 
@@ -344,7 +344,7 @@ $$
 
 标量没有 Lorentz 指标，因此变换后数值相同；矢量的上指标乘以 $\Lambda$，协矢量的下指标乘以带混合指标的 $\Lambda_{\mu}{}^{\nu}$。Poincaré 群在 Lorentz 变换之外还包括时空平移。
 
-# 4. 指标收缩、四动量与不变微分算子
+# 04. 指标收缩、四动量与不变微分算子
 
 对应图片：
 
@@ -353,7 +353,7 @@ $$
 
 ## 板书整理
 
-![[Picture/2.1/11.jpg]]
+![[Picture/02.1/11.jpg]]
 
 板书定义 $V^{\mu}$ 与 $W_{\mu}$ 的 contraction：
 
@@ -378,7 +378,7 @@ $$
 
 因此一次上、下指标收缩得到 Lorentz scalar。
 
-![[Picture/2.1/12.jpg]]
+![[Picture/02.1/12.jpg]]
 
 ### 四动量和标量梯度
 
@@ -430,7 +430,7 @@ $$
 
 收缩中的重复指标是求和指标（dummy index），而未被求和的指标是 free index。洛伦兹变换矩阵与其逆矩阵相乘产生 Kronecker delta，从而使收缩量不变。
 
-# 5. 张量场与洛伦兹不变方程
+# 05. 张量场与洛伦兹不变方程
 
 对应图片：
 
@@ -439,7 +439,7 @@ $$
 
 ## 板书整理
 
-![[Picture/2.1/13.jpg]]
+![[Picture/02.1/13.jpg]]
 
 板书给出 Klein–Gordon 方程的例子：
 
@@ -478,7 +478,7 @@ D'^{\mu\nu}{}_{\rho\sigma\tau}(x')
 D^{\alpha\beta}{}_{\gamma\delta\epsilon}(x).
 $$
 
-![[Picture/2.1/14.jpg]]
+![[Picture/02.1/14.jpg]]
 
 ### Faraday tensor
 
@@ -521,7 +521,7 @@ $$
 
 张量方程的指标结构决定其变换性质：所有指标都收缩时得到标量；保留一个 free index 时得到矢量；保留更多 free indices 时得到相应阶数的张量。因此方程两边具有相同的张量类型，等式在洛伦兹变换下保持成立。
 
-# 6. 相对论性公设与 Hilbert 空间中的幺正表示
+# 06. 相对论性公设与 Hilbert 空间中的幺正表示
 
 对应图片：
 
@@ -530,7 +530,7 @@ $$
 
 ## 板书整理
 
-![[Picture/2.1/15.jpg]]
+![[Picture/02.1/15.jpg]]
 
 ### Relativity 的公设
 
@@ -548,7 +548,7 @@ $$
 
 关联一个算符 $U(\Lambda)$。
 
-![[Picture/2.1/16.jpg]]
+![[Picture/02.1/16.jpg]]
 
 表示满足群乘法：
 
@@ -609,10 +609,10 @@ Lorentz 不变方程与 Hilbert 空间幺正表示
 
 # 推导逻辑与内容正确性检查
 
-- 图片 2 中从 $g^{-1}\Lambda^Tg=\Lambda^{-1}$ 到 $\Lambda_{\mu}{}^{\nu}=(\Lambda^{-1})^{\nu}{}_{\mu}$ 的步骤依赖行、列指标的排列；按板书的混合指标定义，矩阵乘法顺序是一致的。
-- 图片 3 的行列式推导使用 $\det(M^T)=\det M$ 和 $\det(M^{-1})=1/\det M$，因此得到 $(\det\Lambda)^2=1$。
-- 图片 4 中空间项 $\delta_{ij}\Lambda^i{}_0\Lambda^j{}_0$ 非负，所以确实推出 $|\Lambda^0{}_0|\ge1$。
-- 图片 6–7 的无穷小逆矩阵只保留 $O(\varepsilon)$，$O(\varepsilon^2)$ 项按板书标记为忽略；一阶交叉项相消。
+- 图片 02 中从 $g^{-1}\Lambda^Tg=\Lambda^{-1}$ 到 $\Lambda_{\mu}{}^{\nu}=(\Lambda^{-1})^{\nu}{}_{\mu}$ 的步骤依赖行、列指标的排列；按板书的混合指标定义，矩阵乘法顺序是一致的。
+- 图片 03 的行列式推导使用 $\det(M^T)=\det M$ 和 $\det(M^{-1})=1/\det M$，因此得到 $(\det\Lambda)^2=1$。
+- 图片 04 中空间项 $\delta_{ij}\Lambda^i{}_0\Lambda^j{}_0$ 非负，所以确实推出 $|\Lambda^0{}_0|\ge1$。
+- 图片 06–07 的无穷小逆矩阵只保留 $O(\varepsilon)$，$O(\varepsilon^2)$ 项按板书标记为忽略；一阶交叉项相消。
 - 图片 11 的收缩不变性使用 $\Lambda^{\mu}{}_{\rho}(\Lambda^{-1})^{\sigma}{}_{\mu}=\delta^{\sigma}{}_{\rho}$，推导成立。
 - 图片 12 的度规符号为 $(-,+,+,+)$，因此 D'Alembertian 的时间项带负号，与板书展开一致。
 - 图片 14 的 Maxwell 方程在无源情形写成 $\partial_{\mu}F^{\mu\nu}=0$；板书没有引入电流项，因此未自行添加源项。
