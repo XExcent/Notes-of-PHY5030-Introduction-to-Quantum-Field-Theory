@@ -1,6 +1,6 @@
 ---
 title: "量子场论导论 Lecture 08.1"
-date: 2026-10-28
+date: 2026-10-27
 tags:
   - 量子场论导论
   - lecture
@@ -17,7 +17,7 @@ source: "课堂板书"
 
 本节从上次课的散射、粒子衰变及 LSZ 约化公式回顾出发，说明场的物理质量、真空期望值和单粒子矩阵元的归一化条件。随后用渐近产生与湮灭算符表示入射态、出射态和散射矩阵元，给出 LSZ 公式。接着通过二点函数的时间排序与等时对易关系，逐步说明接触项的来源，并联系自由场的费曼传播子。最后利用分部积分和渐近自由条件，证明渐近算符之差与场的四维积分之间的关系，并讨论这一推导对具体相互作用形式的独立性。
 
-<!-- date 为整理日期；板书未标明授课日期。正文按 Picture/08.1/01.jpg 至 13.jpg 的编号顺序展开。原图使用带目录的 Obsidian 引用，以区分不同课次的同名图片。板书疑似问题保留原式并就地标注。手写的产生算符上标 + 以 LaTeX 的 \dagger 表示。 -->
+<!-- 授课日期取自图 01、02、04 至 13 一致的原始拍摄日期。 -->
 
 ---
 
@@ -39,7 +39,7 @@ source: "课堂板书"
 - 粒子衰变。
 - LSZ 约化公式。
 
-引入含时算符 $\widetilde a_{\vec p}(t)$、$\widetilde a^\dagger_{\vec p}(t)$，板书列出
+引入含时算符 $\widetilde a_{\vec p}(t)$、$\widetilde a^{+}_{\vec p}(t)$，板书列出
 
 $$
 \widetilde a_{\vec p}(t)|\Omega\rangle=0,
@@ -54,7 +54,7 @@ $$
 \phi(x)=\int\frac{d^3p}{(2\pi)^3\sqrt{2\omega_p}}
 \left[
 \widetilde a_{\vec p}(t)e^{ip\cdot x}
-+\widetilde a^\dagger_{\vec p}(t)e^{-ip\cdot x}
++\widetilde a^{+}_{\vec p}(t)e^{-ip\cdot x}
 \right].
 $$
 
@@ -175,8 +175,8 @@ $Y$、$Z$ 和 $m'$ 分别出现在场的一次项、动能项和质量项中。�
 $$
 |i;-\infty\rangle
 =\sqrt{2\omega_1}\sqrt{2\omega_2}\cdots
-\widetilde a^\dagger_{\vec p_1}(-\infty)
-\widetilde a^\dagger_{\vec p_2}(-\infty)\cdots
+\widetilde a^{+}_{\vec p_1}(-\infty)
+\widetilde a^{+}_{\vec p_2}(-\infty)\cdots
 |\Omega\rangle.
 $$
 
@@ -222,9 +222,9 @@ $$
 >
 > 板书内容：入射因子写为 $\widetilde a_{\vec p_1}(-\infty)$，未写产生算符的上标。
 >
-> 检查结果：疑似漏写 $\dagger$。
+> 检查结果：疑似漏写 $+$。
 >
-> 说明：由本图上方的入射态定义，这两行的入射因子应对应 $\widetilde a^\dagger_{\vec p_1}(-\infty)$。若按原式直接用湮灭算符作用于真空，矩阵元会消失。下一张板书在对应位置写出了产生算符。
+> 说明：由本图上方的入射态定义，这两行的入射因子应对应 $\widetilde a^{+}_{\vec p_1}(-\infty)$。若按原式直接用湮灭算符作用于真空，矩阵元会消失。下一张板书在对应位置写出了产生算符。
 >
 > 注意：以上为检查提示，未修改原板书内容。
 
@@ -232,7 +232,7 @@ $$
 
 $$
 |\vec p;t\rangle\equiv
-\sqrt{2\omega_p}\,\widetilde a^\dagger_{\vec p}(t)|\Omega\rangle.
+\sqrt{2\omega_p}\,\widetilde a^{+}_{\vec p}(t)|\Omega\rangle.
 $$
 
 记号：$\{\vec p_1,\vec p_2,\ldots\}$ 是初态粒子的动量；$\{\vec p'_1,\vec p'_2,\ldots\}$ 是末态粒子的动量。能量满足
@@ -272,8 +272,8 @@ $$
 \right]\cdots\\
 &\hspace{2em}\times
 \left[
-\widetilde a^\dagger_{\vec p_1}(-\infty)
--\widetilde a^\dagger_{\vec p_1}(+\infty)
+\widetilde a^{+}_{\vec p_1}(-\infty)
+-\widetilde a^{+}_{\vec p_1}(+\infty)
 \right]\cdots
 \Big\}|\Omega\rangle.
 \end{aligned}
@@ -282,7 +282,7 @@ $$
 板书用箭头解释加入的两项：
 
 - $\widetilde a_{\vec p'_1}(-\infty)$ 移向右边，并湮灭 $|\Omega\rangle$。
-- $\widetilde a^\dagger_{\vec p_1}(+\infty)$ 移向左边，并湮灭 $\langle\Omega|$。
+- $\widetilde a^{+}_{\vec p_1}(+\infty)$ 移向左边，并湮灭 $\langle\Omega|$。
 
 > [!warning]
 > **板书检查提醒**
@@ -314,8 +314,8 @@ $$
 $$
 \boxed{
 \sqrt{2\omega_p}
-\left[\widetilde a^\dagger_{\vec p}(-\infty)
--\widetilde a^\dagger_{\vec p}(+\infty)\right]
+\left[\widetilde a^{+}_{\vec p}(-\infty)
+-\widetilde a^{+}_{\vec p}(+\infty)\right]
 =i\int d^4x\,e^{+ip\cdot x}
 (-\Box+m^2)\phi(x)
 }.
@@ -477,16 +477,29 @@ $$
 [\phi(t,\vec x),\phi(t,\vec x')]=0.
 $$
 
-板书说明：这个零来自 $\widetilde a_{\vec p}(t)$、$\widetilde a^\dagger_{\vec p}(t)$ 的对易关系。
+板书说明：这个零来自 $\widetilde a_{\vec p}(t)$、$\widetilde a^{+}_{\vec p}(t)$ 的对易关系。
 
 因此
 
 $$
 \partial_t(\cdots)
 =\langle\Omega|T\{
-\partial_t\phi(t,\vec x)\,\phi(t',\vec x')
+\partial_t\phi(t,\vec x)\,\phi(t',\vec x)
 \}|\Omega\rangle.
 $$
+
+> [!warning]
+> **板书检查提醒**
+>
+> 位置：图 08 末行，第一次求导的结果。
+>
+> 板书内容：第二个场写作 $\phi(t',\vec x)$。
+>
+> 检查结果：空间坐标疑似漏了一撇。
+>
+> 说明：本图前两行中第二个场的自变量均为 $(t',\vec x')$。对 $t$ 求导不会改变这个空间坐标，图 09 也沿用了 $\vec x'$。
+>
+> 注意：以上为检查提示，未修改原板书内容。
 
 > 此处使用了 $\delta(t-t')$ 将对易子限制到等时，以及等时场对易子为零的性质。
 
@@ -616,3 +629,222 @@ $$
 自由场本身满足齐次场方程，但时间排序二点函数因接触项而满足带点源的方程，因此是相应微分算符的格林函数。随后引入的 $f(x)$ 用于先建立分部积分恒等式，再将该恒等式用于量子场；这里的极限是空间无穷远的极限。
 
 ---
+
+# 11. 空间分部积分与时间导数的因式分解
+
+对应图片：
+
+- 11
+
+## 板书整理
+
+![[Picture/08.1/11.jpg]]
+
+沿用图 10 的 $f(x)$，把平面波的时间和空间部分写开，再对空间变量分部积分（板书红字 IBP）：
+
+$$
+\begin{aligned}
+i\int d^4x\,e^{-ip\cdot x}(-\Box+m^2)f(x)
+&=i\int d^4x\,e^{i\omega_pt}e^{-i\vec p\cdot\vec x}
+  (\partial_t^2-\vec\nabla^{\,2}+m^2)f(x)\\
+&=i\int d^4x\,e^{i\omega_pt}e^{-i\vec p\cdot\vec x}
+  (\partial_t^2+\vec p^{\,2}+m^2)f(x).
+\end{aligned}
+$$
+
+> [!warning]
+> **板书检查提醒**
+>
+> 位置：图 10 末行至图 11 的空间分部积分。
+>
+> 板书内容：$\lim_{|\vec x|\to\infty}f(x)=0$，随后略去分部积分的空间表面项。
+>
+> 检查结果：单凭这个逐点极限，还不足以保证两次分部积分的表面项都消失。
+>
+> 说明：推导需要含 $f$ 和空间一阶导数的边界积分消失。例如，光滑且在空间具有紧支撑的 $f$ 满足这一要求。
+>
+> 注意：以上为检查提示，未修改原板书内容。
+
+红字把同一个算符依次写为
+
+$$
+\begin{aligned}
+\partial_t^2+\vec p^{\,2}+m^2
+&=\partial_t^2+\omega_p^2\\
+&=(\partial_t+i\omega_p)(\partial_t-i\omega_p)\\
+&=-i\partial_t(i\partial_t+\omega_p)+\omega_p(i\partial_t+\omega_p).
+\end{aligned}
+$$
+
+乘回积分前的 $i$，上面的积分成为
+
+$$
+\int d^4x\,e^{-i\vec p\cdot\vec x}e^{i\omega_pt}
+\left[
+\partial_t(i\partial_t+\omega_p)f(x)
++i\omega_p(i\partial_t+\omega_p)f(x)
+\right].
+$$
+
+蓝字对第一项使用乘积求导法则：
+
+$$
+e^{i\omega_pt}\partial_t(i\partial_t+\omega_p)f
+=\partial_t\!\left[e^{i\omega_pt}(i\partial_t+\omega_p)f\right]
+-(\partial_te^{i\omega_pt})(i\partial_t+\omega_p)f.
+$$
+
+板书划去了最后的负项与上一行相应的正项，因为 $\partial_te^{i\omega_pt}=i\omega_pe^{i\omega_pt}$。
+
+## 解释
+
+空间分部积分让 $-\vec\nabla^{\,2}$ 作用在平面波上，给出 $\vec p^{\,2}$。再用 $\omega_p^2=\vec p^{\,2}+m^2$，时间部分便可以合成一个全导数，下一步只需计算时间积分的两个端点。
+
+---
+
+# 12. 在时间端点代入场的展开
+
+对应图片：
+
+- 12
+
+## 板书整理
+
+![[Picture/08.1/12.jpg]]
+
+接图 11 的最后一步，
+
+$$
+\begin{aligned}
+i\int d^4x\,e^{-ip\cdot x}(-\Box+m^2)f(x)
+&=\int d^4x\,e^{-i\vec p\cdot\vec x}
+  \partial_t\!\left[e^{i\omega_pt}(i\partial_t+\omega_p)f\right]\\
+&=\left[e^{i\omega_pt}\int d^3x\,e^{-i\vec p\cdot\vec x}
+  (i\partial_t+\omega_p)f\right]_{t=-\infty}^{t=+\infty}.
+\end{aligned}
+$$
+
+应用于 $\phi$。将图 01 的场展开代入端点表达式，场展开的动量积分变量记为 $\vec q$：
+
+$$
+\begin{aligned}
+&i\int d^4x\,e^{-ip\cdot x}(-\Box+m^2)\phi\\
+&=\Bigg[e^{i\omega_pt}\int d^3x\,e^{-i\vec p\cdot\vec x}
+(i\partial_t+\omega_p)
+\int\frac{d^3q}{(2\pi)^3\sqrt{2\omega_q}}
+\left[\widetilde a_{\vec q}(t)e^{iq\cdot x}
++\widetilde a^{+}_{\vec q}(t)e^{-iq\cdot x}\right]
+\Bigg]_{t=-\infty}^{t=+\infty}.
+\end{aligned}
+$$
+
+红字标出 $iq\cdot x=-i\omega_qt+i\vec q\cdot\vec x$。展开时间导数，并合并空间相位：
+
+$$
+\begin{aligned}
+=\Bigg[&e^{i\omega_pt}\int\frac{d^3q}{(2\pi)^3\sqrt{2\omega_q}}\int d^3x\,
+\Big[
+\widetilde a_{\vec q}(t)(\omega_q+\omega_p)
+e^{-i\omega_qt}e^{i(\vec q-\vec p)\cdot\vec x}\\
+&+\widetilde a^{+}_{\vec q}(t)(-\omega_q+\omega_p)
+e^{i\omega_qt}e^{-i(\vec q+\vec p)\cdot\vec x}\\
+&+\partial_t\widetilde a_{\vec q}(t)[\cdots]
++\partial_t\widetilde a^{+}_{\vec q}(t)[\cdots]
+\Big]\Bigg]_{t=-\infty}^{t=+\infty}.
+\end{aligned}
+$$
+
+板书以 $[\cdots]$ 略写最后两项的因子，并在各项旁标出筛选过程：
+
+- 第一项的空间积分给出与 $\delta^3(\vec q-\vec p)$ 成正比的因子，故 $\omega_q=\omega_p$，留下 $\omega_q+\omega_p=2\omega_p$。
+- 第二项的空间积分给出与 $\delta^3(\vec q+\vec p)$ 成正比的因子。尽管 $\vec q=-\vec p$，仍有 $\omega_q=\omega_p$，故 $-\omega_q+\omega_p=0$。
+- 蓝字把 $\partial_t\widetilde a_{\vec q}(t)$ 与 $\partial_t\widetilde a^{+}_{\vec q}(t)$ 连到“在 $t=\pm\infty$ 为零”，旁注说明算符渐近趋于自由理论的 $a,a^{+}$。
+
+## 解释
+
+空间积分选择动量，时间微分区分平面波的两种频率。两者合用后只留下湮灭算符项。最后两项的消失使用了板书的渐近自由条件，此步只在两个时间端点使用。
+
+---
+
+# 13. 取端点之差与 LSZ 的适用范围
+
+对应图片：
+
+- 13
+
+## 板书整理
+
+![[Picture/08.1/13.jpg]]
+
+保留图 12 中选出的项，上式继续为
+
+$$
+\begin{aligned}
+&\left[
+e^{i\omega_pt}\cdot\frac{1}{\sqrt{2\omega_p}}
+\cdot\widetilde a_{\vec p}(t)\cdot 2\omega_p\cdot e^{-i\omega_pt}
+\right]_{t=-\infty}^{t=+\infty}\\
+&=\left.\sqrt{2\omega_p}\,\widetilde a_{\vec p}(t)
+\right|_{t=-\infty}^{t=+\infty}\\
+&=\sqrt{2\omega_p}
+\left[\widetilde a_{\vec p}(+\infty)-\widetilde a_{\vec p}(-\infty)\right].
+\end{aligned}
+$$
+
+板书结语指出，证明没有指定 $\phi$ 的拉格朗日量或哈密顿量的具体形式，由此称 LSZ 公式适用于“任何量子场”（any quantum field），并举出声子、质子、中子等例子，说明场也可描述非基本粒子的激发。
+
+> [!warning]
+> **板书检查提醒**
+>
+> 位置：图 13 的结语。
+>
+> 板书内容：LSZ 公式适用于“any quantum field”。
+>
+> 检查结果：这句话的适用范围需要结合证明的前提理解。
+>
+> 说明：图 02 要求场与单粒子态有非零重叠，图 12 使用了自由渐近粒子态。具体相互作用可以不同，但仍须存在相应的稳定渐近激发。板上的算符与色散关系针对标量场；对质子、中子等有自旋的粒子，外线算符和归一化须作相应调整。声子例子也需要采用该模式的色散关系。
+>
+> 注意：以上为检查提示，未修改原板书内容。
+
+## 解释
+
+端点式中的两个时间相位抵消，$2\omega_p/\sqrt{2\omega_p}$ 给出命题中的归一化因子。这就从四维积分导出了图 05 的第一条命题。对于这里的实场，取厄米共轭并反转端点差的次序，即得到图 05 的第二条命题。
+
+---
+
+# 本节知识结构
+
+上节回顾与含时算符的场展开（01）  
+↓  
+物理质量、真空期望值和单粒子矩阵元的归一化条件（02–03）  
+↓  
+渐近态的内积 → 渐近算符差 → LSZ 约化公式（04–06）  
+↓  
+展开时间排序 → 一次求导的等时对易子为零 → 二次求导留下接触项（07–09）  
+↓  
+自由场费曼传播子的格林函数方程（10）  
+↓  
+空间分部积分 → 时间全导数 → 渐近端点的动量筛选 → 算符差命题及其适用范围（10–13）
+
+# 核心公式清单
+
+| 公式 | 含义 |
+| --- | --- |
+| $p\cdot x=-\omega_pt+\vec p\cdot\vec x,\quad\omega_p=\sqrt{\vec p^{\,2}+m^2}$ | 平面波相位与物理质量约定（01） |
+| $\phi(x)=\int\frac{d^3p}{(2\pi)^3\sqrt{2\omega_p}}[\widetilde a_{\vec p}(t)e^{ip\cdot x}+\widetilde a^{+}_{\vec p}(t)e^{-ip\cdot x}]$ | 含时算符的场展开（01） |
+| $\langle\Omega\vert\phi(x)\vert\Omega\rangle=0,\quad\langle\vec p;t\vert\phi(x)\vert\Omega\rangle=e^{-ip\cdot x}$ | 蝌蚪项消除与波函数归一化（02） |
+| $\mathcal L=-\tfrac12 Z(\partial\phi)^2-\tfrac12 m'^2\phi^2+Y\phi+(\text{interactions})$ | 自由理论取 $Y=0,\ Z=1,\ m'=m$（03） |
+| $\vert\vec p;t\rangle=\sqrt{2\omega_p}\,\widetilde a^{+}_{\vec p}(t)\vert\Omega\rangle,\quad\langle f\vert\hat S\vert i\rangle=\langle f;+\infty\vert i;-\infty\rangle$ | 单粒子态归一化与散射矩阵元（04） |
+| $\sqrt{2\omega_p}[\widetilde a_{\vec p}(+\infty)-\widetilde a_{\vec p}(-\infty)]=i\int d^4x\,e^{-ip\cdot x}(-\Box+m^2)\phi(x)$ | 出射外线对应的湮灭算符差（05、13） |
+| $\sqrt{2\omega_p}[\widetilde a^{+}_{\vec p}(-\infty)-\widetilde a^{+}_{\vec p}(+\infty)]=i\int d^4x\,e^{ip\cdot x}(-\Box+m^2)\phi(x)$ | 入射外线对应的产生算符差（05） |
+| $\langle f\vert\hat S\vert i\rangle=[i\int d^4x_1\,e^{ip_1\cdot x_1}(-\Box_{x_1}+m^2)]\cdots[i\int d^4x'_1\,e^{-ip'_1\cdot x'_1}(-\Box_{x'_1}+m^2)]\cdots\langle\Omega\vert T\{\phi(x_1)\cdots\phi(x'_1)\cdots\}\vert\Omega\rangle+(\text{contact terms})$ | 各外线分别作用于时间排序关联函数（06） |
+| $\partial_t\Theta(t-t')=\delta(t-t'),\quad[\phi(t,\vec x),\phi(t,\vec x')]=0$ | 第一次求导产生的等时项消失（07–08） |
+| $[\partial_t\phi(t,\vec x),\phi(t,\vec x')]=-i\delta^{(3)}(\vec x-\vec x')$ | 第二次求导留下等时项，系数沿用图 09 的归一化（09） |
+| $(-\Box_x+m^2)\langle\Omega\vert T\{\phi(x)\phi(y)\}\vert\Omega\rangle=\langle\Omega\vert T\{[(-\Box_x+m^2)\phi(x)]\phi(y)\}\vert\Omega\rangle-i\delta^{(4)}(x-y)$ | 二点函数的接触项及其符号（07–09） |
+| $(\Box_x-m^2)D_F(x-x')=i\delta^{(4)}(x-x')$ | 自由场费曼传播子满足的格林函数方程（10） |
+| $\partial_t^2+\omega_p^2=(\partial_t+i\omega_p)(\partial_t-i\omega_p)$ | 时间微分算符的因式分解（11） |
+| $i\int d^4x\,e^{-ip\cdot x}(-\Box+m^2)f(x)=\left[e^{i\omega_pt}\int d^3x\,e^{-i\vec p\cdot\vec x}(i\partial_t+\omega_p)f\right]_{t=-\infty}^{t=+\infty}$ | 四维积分化为两个时间端点之差（11–12） |
+
+# 板书完整性与数学检查
+
+图 01 至 13 编号连续，均已按序引用。图 12 的 $[\cdots]$ 是原板书对导数项系数的省写。图 04、08 的疑似漏写，以及图 05、09、11、13 涉及的对易关系、边界条件和适用范围，均在相应推导旁标注。
