@@ -1,5 +1,5 @@
 ---
-title: "量子场论导论 Lecture 03.1"
+title: 量子场论导论 Lecture 03.1
 date: 2026-09-23
 tags:
   - 量子场论导论
@@ -8,9 +8,9 @@ tags:
   - Noether定理
   - 守恒流
   - 时空平移
-source: "课堂板书"
-generate: GPT-6-Astra
-review: GPT-6-Astra
+source: 课堂板书
+generate: GPT-5.6-Sol-High
+review: GPT-6-Astra-High
 ---
 
 # Lecture 03.1: Hamiltonian 与 Noether 定理

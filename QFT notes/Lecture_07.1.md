@@ -1,5 +1,5 @@
 ---
-title: "量子场论导论 Lecture 07.1"
+title: 量子场论导论 Lecture 07.1
 date: 2026-10-20
 tags:
   - 量子场论导论
@@ -8,8 +8,8 @@ tags:
   - 散射振幅
   - 相空间
   - 二体散射
-source: "课堂板书"
-generate: GPT-6-Astra
+source: 课堂板书
+generate: GPT-6-Astra-High
 ---
 
 # Lecture 07.1: 散射概率、洛伦兹不变相空间与二体散射截面

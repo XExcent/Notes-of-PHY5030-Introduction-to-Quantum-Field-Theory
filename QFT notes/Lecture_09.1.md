@@ -1,5 +1,5 @@
 ---
-title: "量子场论导论 Lecture 09.1"
+title: 量子场论导论 Lecture 09.1
 date: 2026-11-03
 tags:
   - 量子场论导论
@@ -9,8 +9,8 @@ tags:
   - 对称因子
   - 蝌蚪图抵消
   - 反项
-source: "课堂板书"
-generate: GPT-6-Astra
+source: 课堂板书
+generate: GPT-6-Astra-High
 ---
 
 # Lecture 09.1: 相互作用理论的微扰展开、费曼规则与蝌蚪图抵消

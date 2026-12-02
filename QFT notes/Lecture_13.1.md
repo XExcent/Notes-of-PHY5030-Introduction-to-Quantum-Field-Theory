@@ -1,5 +1,5 @@
 ---
-title: "量子场论导论 Lecture 13.1"
+title: 量子场论导论 Lecture 13.1
 date: 2026-12-01
 tags:
   - 量子场论导论
@@ -8,8 +8,8 @@ tags:
   - LSZ约化
   - 顶点函数
   - 标量场论
-source: "课堂板书"
-generate: GPT-6.2-Astra
+source: 课堂板书
+generate: GPT-6.2-Astra-High
 ---
 
 # Lecture 13.1：重整化标度、外线截肢与四点顶点的一圈修正

@@ -1,6 +1,6 @@
 ---
-title: "量子场论导论 Lecture 10.1"
-date: null
+title: 量子场论导论 Lecture 10.1
+date:
 tags:
   - 量子场论导论
   - lecture
@@ -8,8 +8,8 @@ tags:
   - Wick旋转
   - 维数积分
   - Feynman参数
-source: "课堂板书"
-generate: GPT-6-Astra
+source: 课堂板书
+generate: GPT-6-Astra-High
 ---
 
 # Lecture 10.1: 蝌蚪图抵消、Wick 旋转与维数积分

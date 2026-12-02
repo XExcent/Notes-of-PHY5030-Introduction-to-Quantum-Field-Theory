@@ -1,5 +1,5 @@
 ---
-title: "量子场论导论 Lecture 07.2"
+title: 量子场论导论 Lecture 07.2
 date: 2026-10-24
 tags:
   - 量子场论导论
@@ -8,8 +8,8 @@ tags:
   - 散射阈值
   - 粒子衰变
   - LSZ约化公式
-source: "课堂板书"
-generate: GPT-6-Astra
+source: 课堂板书
+generate: GPT-6-Astra-High
 ---
 
 # Lecture 07.2: 二体散射截面、粒子衰变与 LSZ 约化公式引入

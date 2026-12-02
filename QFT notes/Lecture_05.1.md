@@ -10,7 +10,7 @@ tags:
   - 真空能
   - 多粒子态
 source: 课堂板书
-generate: GPT-6-Astra
+generate: GPT-6-Astra-High
 ---
 
 # Lecture 05.1: 实标量场的正则量子化、Hamiltonian 与多粒子态

@@ -1,14 +1,14 @@
 ---
-title: "量子场论导论 Lecture 10.2"
-date: null
+title: 量子场论导论 Lecture 10.2
+date:
 tags:
   - 量子场论导论
   - lecture
   - Pauli-Villars正则化
   - Feynman参数
   - 动量空间费曼规则
-source: "课堂板书"
-generate: GPT-6-Astra
+source: 课堂板书
+generate: GPT-6-Astra-High
 ---
 
 # Lecture 10.2: 正则化与动量空间费曼规则

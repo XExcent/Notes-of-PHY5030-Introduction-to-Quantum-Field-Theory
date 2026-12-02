@@ -7,8 +7,8 @@ tags:
   - Klein-Gordon方程
   - Fock空间
 source: 课堂板书
-generate: GPT-5.6-Sol
-review: GPT-6-Astra
+generate: GPT-5.6-Sol-High
+review: GPT-6-Astra-High
 ---
 
 # Lecture 01.1: 为什么需要量子场论

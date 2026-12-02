@@ -1,5 +1,5 @@
 ---
-title: "量子场论导论 Lecture 11.2"
+title: 量子场论导论 Lecture 11.2
 date: 2026-11-20
 tags:
   - 量子场论导论
@@ -8,8 +8,8 @@ tags:
   - 自能
   - 重整化条件
   - 维数正则化
-source: "课堂板书"
-generate: GPT-6-Astra
+source: 课堂板书
+generate: GPT-6-Astra-High
 ---
 
 # Lecture 11.2: 精确传播子、自能与维数正则化

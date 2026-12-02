@@ -1,5 +1,5 @@
 ---
-title: "量子场论导论 Lecture 06.2"
+title: 量子场论导论 Lecture 06.2
 date: 2026-10-16
 tags:
   - 量子场论导论
@@ -9,8 +9,8 @@ tags:
   - 时间排序
   - 散射矩阵
   - 散射截面
-source: "课堂板书"
-generate: GPT-6-Astra
+source: 课堂板书
+generate: GPT-6-Astra-High
 ---
 
 # Lecture 06.2: 推迟传播子的初值解、费曼传播子与散射截面

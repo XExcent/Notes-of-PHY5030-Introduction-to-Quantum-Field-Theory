@@ -1,5 +1,5 @@
 ---
-title: "量子场论导论 Lecture 08.1"
+title: 量子场论导论 Lecture 08.1
 date: 2026-10-27
 tags:
   - 量子场论导论
@@ -8,8 +8,8 @@ tags:
   - 渐近态
   - 接触项
   - 时间排序
-source: "课堂板书"
-generate: GPT-6-Astra
+source: 课堂板书
+generate: GPT-6-Astra-High
 ---
 
 # Lecture 08.1: LSZ 约化公式、接触项与渐近算符关系的证明

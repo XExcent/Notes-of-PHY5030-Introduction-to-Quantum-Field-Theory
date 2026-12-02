@@ -1,14 +1,14 @@
 ---
-title: "量子场论导论 Lecture 11.1"
-date: null
+title: 量子场论导论 Lecture 11.1
+date:
 tags:
   - 量子场论导论
   - lecture
   - 费曼图
   - 散射截面
   - Mandelstam变量
-source: "课堂板书"
-generate: GPT-6-Astra
+source: 课堂板书
+generate: GPT-6-Astra-High
 ---
 
 # Lecture 11.1: 动量空间费曼规则与散射截面

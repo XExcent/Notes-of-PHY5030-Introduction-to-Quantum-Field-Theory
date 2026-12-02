@@ -1,5 +1,5 @@
 ---
-title: "量子场论导论 Lecture 08.2"
+title: 量子场论导论 Lecture 08.2
 date: 2026-10-30
 tags:
   - 量子场论导论
@@ -8,8 +8,8 @@ tags:
   - Schwinger-Dyson方程
   - Ward-Takahashi恒等式
   - Wick定理
-source: "课堂板书"
-generate: GPT-6-Astra
+source: 课堂板书
+generate: GPT-6.2-Astra-High
 ---
 
 # Lecture 08.2: 拉格朗日微扰论、Schwinger–Dyson 方程、Ward–Takahashi 恒等式与 Wick 定理

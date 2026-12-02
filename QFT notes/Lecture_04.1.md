@@ -1,5 +1,5 @@
 ---
-title: "量子场论导论 Lecture 04.1"
+title: 量子场论导论 Lecture 04.1
 date: 2026-10-02
 tags:
   - 量子场论导论
@@ -10,9 +10,8 @@ tags:
   - Klein-Gordon场
   - Yukawa势
   - 场量子化
-source: "课堂板书"
-generate: GPT-6-Astra
-review: GPT-6-Astra
+source: 课堂板书
+generate: GPT-6-Astra-High
 ---
 
 # Lecture 04.1: 能量动量张量、外源与标量场

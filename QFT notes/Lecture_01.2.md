@@ -1,14 +1,14 @@
 ---
-title: "量子场论导论 Lecture 01.2"
+title: 量子场论导论 Lecture 01.2
 date: 2026-09-23
 tags:
   - 量子场论导论
   - lecture
   - Fock空间
   - 洛伦兹不变性
-source: "课堂板书"
-generate: GPT-6-Astra
-review: GPT-6-Astra
+source: 课堂板书
+generate: GPT-5.6-Sol-High
+review: GPT-6-Astra-High
 ---
 
 # Lecture 01.2: 从多粒子薛定谔方程到洛伦兹不变性
