@@ -1,13 +1,13 @@
 ---
-title: "量子场论导论 Lecture 01.1"
+title: 量子场论导论 Lecture 01.1
 date: 2026-09-23
 tags:
   - 量子场论导论
   - lecture
   - Klein-Gordon方程
   - Fock空间
-source: "课堂板书"
-generate: GPT-6-Astra
+source: 课堂板书
+generate: GPT-5.6-Sol
 review: GPT-6-Astra
 ---
 
