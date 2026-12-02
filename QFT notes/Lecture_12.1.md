@@ -1,5 +1,5 @@
 ---
-title: "量子场论导论 Lecture 12.1"
+title: 量子场论导论 Lecture 12.1
 date: 2026-11-24
 tags:
   - 量子场论导论
@@ -9,8 +9,8 @@ tags:
   - 重整化方案
   - 反常量纲
   - 重整化群
-source: "课堂板书"
-generate: Claude-Opus-5.5
+source: 课堂板书
+generate: Claude-Opus-5.5-High
 ---
 
 # Lecture 12.1: φ⁴ 理论的一圈自能、重整化方案与反常量纲
