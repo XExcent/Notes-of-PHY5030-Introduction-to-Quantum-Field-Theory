@@ -10,6 +10,7 @@ tags:
   - 蝌蚪图抵消
   - 反项
 source: "课堂板书"
+generate: GPT-6-Astra
 ---
 
 # Lecture 09.1: 相互作用理论的微扰展开、费曼规则与蝌蚪图抵消

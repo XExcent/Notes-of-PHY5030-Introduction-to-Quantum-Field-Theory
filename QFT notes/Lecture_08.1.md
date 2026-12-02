@@ -9,6 +9,7 @@ tags:
   - 接触项
   - 时间排序
 source: "课堂板书"
+generate: GPT-6-Astra
 ---
 
 # Lecture 08.1: LSZ 约化公式、接触项与渐近算符关系的证明

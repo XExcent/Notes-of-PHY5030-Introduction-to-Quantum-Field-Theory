@@ -10,6 +10,7 @@ tags:
   - 推迟传播子
   - Klein-Gordon方程
 source: "课堂板书"
+generate: GPT-6-Astra
 ---
 
 # Lecture 06.1: 粒子态的归一化、场对易子与推迟传播子

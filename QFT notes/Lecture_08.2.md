@@ -9,6 +9,7 @@ tags:
   - Ward-Takahashi恒等式
   - Wick定理
 source: "课堂板书"
+generate: GPT-6-Astra
 ---
 
 # Lecture 08.2: 拉格朗日微扰论、Schwinger–Dyson 方程、Ward–Takahashi 恒等式与 Wick 定理

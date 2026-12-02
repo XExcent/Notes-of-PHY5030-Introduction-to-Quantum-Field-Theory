@@ -9,6 +9,7 @@ tags:
   - 粒子衰变
   - LSZ约化公式
 source: "课堂板书"
+generate: GPT-6-Astra
 ---
 
 # Lecture 07.2: 二体散射截面、粒子衰变与 LSZ 约化公式引入

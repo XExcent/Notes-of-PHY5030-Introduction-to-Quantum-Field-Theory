@@ -8,6 +8,8 @@ tags:
   - 平移群
   - 标量场
 source: "课堂板书"
+generate: GPT-6-Astra
+review: GPT-6-Astra
 ---
 
 # Lecture 02.2: 场算符的时空变换与经典场论基础

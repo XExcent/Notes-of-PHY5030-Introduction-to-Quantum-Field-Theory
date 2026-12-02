@@ -10,6 +10,7 @@ tags:
   - 反常量纲
   - 重整化群
 source: "课堂板书"
+generate: Claude-Opus-5.5
 ---
 
 # Lecture 12.1: φ⁴ 理论的一圈自能、重整化方案与反常量纲

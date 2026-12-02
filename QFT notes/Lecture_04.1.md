@@ -11,6 +11,8 @@ tags:
   - Yukawa势
   - 场量子化
 source: "课堂板书"
+generate: GPT-6-Astra
+review: GPT-6-Astra
 ---
 
 # Lecture 04.1: 能量动量张量、外源与标量场

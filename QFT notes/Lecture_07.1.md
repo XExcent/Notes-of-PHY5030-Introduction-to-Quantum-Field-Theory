@@ -9,6 +9,7 @@ tags:
   - 相空间
   - 二体散射
 source: "课堂板书"
+generate: GPT-6-Astra
 ---
 
 # Lecture 07.1: 散射概率、洛伦兹不变相空间与二体散射截面

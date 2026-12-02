@@ -8,6 +8,7 @@ tags:
   - Feynman参数
   - 动量空间费曼规则
 source: "课堂板书"
+generate: GPT-6-Astra
 ---
 
 # Lecture 10.2: 正则化与动量空间费曼规则

@@ -1,5 +1,5 @@
 ---
-title: "量子场论导论 Lecture 05.1"
+title: 量子场论导论 Lecture 05.1
 date: 2026-10-09
 tags:
   - 量子场论导论
@@ -9,7 +9,8 @@ tags:
   - Klein-Gordon场
   - 真空能
   - 多粒子态
-source: "课堂板书"
+source: 课堂板书
+generate: GPT-6-Astra
 ---
 
 # Lecture 05.1: 实标量场的正则量子化、Hamiltonian 与多粒子态

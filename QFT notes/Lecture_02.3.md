@@ -9,6 +9,8 @@ tags:
   - Proca方程
   - Maxwell方程
 source: "课堂板书"
+generate: GPT-6-Astra
+review: GPT-6-Astra
 ---
 
 # Lecture 02.3: 自由场、相互作用与矢量场方程

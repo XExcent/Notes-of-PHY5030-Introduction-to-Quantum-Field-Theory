@@ -9,6 +9,7 @@ tags:
   - 维数积分
   - Feynman参数
 source: "课堂板书"
+generate: GPT-6-Astra
 ---
 
 # Lecture 10.1: 蝌蚪图抵消、Wick 旋转与维数积分

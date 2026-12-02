@@ -8,6 +8,7 @@ tags:
   - 散射截面
   - Mandelstam变量
 source: "课堂板书"
+generate: GPT-6-Astra
 ---
 
 # Lecture 11.1: 动量空间费曼规则与散射截面

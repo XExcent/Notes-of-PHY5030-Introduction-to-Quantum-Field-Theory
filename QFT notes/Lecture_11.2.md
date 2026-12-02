@@ -9,6 +9,7 @@ tags:
   - 重整化条件
   - 维数正则化
 source: "课堂板书"
+generate: GPT-6-Astra
 ---
 
 # Lecture 11.2: 精确传播子、自能与维数正则化

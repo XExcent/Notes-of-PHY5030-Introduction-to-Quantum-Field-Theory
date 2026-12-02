@@ -9,6 +9,8 @@ tags:
   - 守恒流
   - 时空平移
 source: "课堂板书"
+generate: GPT-6-Astra
+review: GPT-6-Astra
 ---
 
 # Lecture 03.1: Hamiltonian 与 Noether 定理

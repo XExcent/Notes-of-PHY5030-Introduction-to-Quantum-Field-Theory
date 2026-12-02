@@ -7,6 +7,8 @@ tags:
   - 洛伦兹变换
   - 洛伦兹场
 source: "课堂板书"
+generate: GPT-6-Astra
+review: GPT-6-Astra
 ---
 
 # Lecture 02.1: 洛伦兹变换、洛伦兹场与场的表示

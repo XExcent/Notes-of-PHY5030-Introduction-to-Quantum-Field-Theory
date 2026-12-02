@@ -9,6 +9,7 @@ tags:
   - 顶点函数
   - 标量场论
 source: "课堂板书"
+generate: GPT-6.2-Astra
 ---
 
 # Lecture 13.1：重整化标度、外线截肢与四点顶点的一圈修正

@@ -7,6 +7,8 @@ tags:
   - Fock空间
   - 洛伦兹不变性
 source: "课堂板书"
+generate: GPT-6-Astra
+review: GPT-6-Astra
 ---
 
 # Lecture 01.2: 从多粒子薛定谔方程到洛伦兹不变性

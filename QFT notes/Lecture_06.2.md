@@ -10,6 +10,7 @@ tags:
   - 散射矩阵
   - 散射截面
 source: "课堂板书"
+generate: GPT-6-Astra
 ---
 
 # Lecture 06.2: 推迟传播子的初值解、费曼传播子与散射截面
