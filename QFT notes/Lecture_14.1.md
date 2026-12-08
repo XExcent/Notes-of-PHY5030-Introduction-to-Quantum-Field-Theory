@@ -1,6 +1,6 @@
 ---
-title: "量子场论导论 Lecture 14.1"
-date: null
+title: 量子场论导论 Lecture 14.1
+date:
 tags:
   - 量子场论导论
   - lecture
@@ -8,7 +8,8 @@ tags:
   - Clifford代数
   - Weyl旋量
   - Dirac共轭
-source: "课堂板书"
+source: 课堂板书
+generate: GPT-6-Astra-High
 ---
 
 # Lecture 14.1: Lorentz 群生成元、Dirac 与 Weyl 表示及旋量双线性
