@@ -1,5 +1,5 @@
 ---
-title: "量子场论导论 Lecture 13.2"
+title: 量子场论导论 Lecture 13.2
 date: 2026-12-04
 tags:
   - 量子场论导论
@@ -8,7 +8,8 @@ tags:
   - β函数
   - 量纲嬗变
   - 洛伦兹群表示
-source: "课堂板书"
+source: 课堂板书
+generate: GPT-6.2-Astra-High
 ---
 
 # Lecture 13.2：从四点散射振幅到跑动耦合与量纲嬗变，初识场的洛伦兹变换
