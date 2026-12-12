@@ -1,6 +1,6 @@
 ---
-title: "量子场论导论 Lecture 14.2"
-date: null
+title: 量子场论导论 Lecture 14.2
+date:
 tags:
   - 量子场论导论
   - lecture
@@ -8,7 +8,8 @@ tags:
   - Lorentz变换
   - Dirac方程
   - 平面波解
-source: "课堂板书"
+source: 课堂板书
+generate: GPT-6.3-Astra-High
 ---
 
 # Lecture 14.2: 旋量双线性的 Lorentz 变换、Dirac 方程与平面波解
