@@ -1,6 +1,6 @@
 ---
-title: "量子场论导论 Lecture 15.1"
-date: null
+title: 量子场论导论 Lecture 15.1
+date:
 tags:
   - 量子场论导论
   - lecture
@@ -9,7 +9,8 @@ tags:
   - 等时反对易关系
   - 哈密顿量
   - U1对称性
-source: "课堂板书"
+source: 课堂板书
+generate: GPT-6.3-Astra-High
 ---
 
 # Lecture 15.1: Dirac 场的量子化、哈密顿量与 $U(1)$ 对称性
