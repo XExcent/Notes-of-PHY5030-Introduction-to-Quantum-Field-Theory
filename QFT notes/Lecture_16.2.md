@@ -1,5 +1,5 @@
 ---
-title: "量子场论导论 Lecture 16.2"
+title: 量子场论导论 Lecture 16.2
 date: 2026-12-25
 tags:
   - 量子场论导论
@@ -10,7 +10,8 @@ tags:
   - Ward恒等式
   - 光子偏振
   - 康普顿散射
-source: "课堂板书"
+source: 课堂板书
+generate: GPT-6.3-Astra-High
 ---
 
 # Lecture 16.2: Bhabha 散射的自旋求和、Ward 恒等式与康普顿散射
