@@ -1,6 +1,6 @@
-# PHY5030 量子场论导论
+# PHY5030 *Introduction to Quantum Field Theory* &#x20;
 
-*Introduction to Quantum Field Theory*　·　16 周　·　28 讲　·　421 张板书原图
+量子场论导论　·　16 周　·　28 讲　·　421 张板书原图
 
 [从第一讲读起](QFT%20notes/Lecture_01.1.md) · [分讲目录](#分讲目录) · [本地阅读](#本地阅读) · [下载笔记与板书（ZIP）](https://github.com/XExcent/Notes-of-PHY5030-Introduction-to-Quantum-Field-Theory/archive/refs/heads/main.zip)
 
@@ -103,4 +103,4 @@ git -C PHY5030 pull --ff-only
 
 欢迎在 [Issues](https://github.com/XExcent/Notes-of-PHY5030-Introduction-to-Quantum-Field-Theory/issues) 中指出问题。请注明**讲次、章节或图片编号**，并附上有疑问的原式和判断依据。
 
-提示词归档 · [笔记生成提示词](archive/generate.md) · [审阅提示词](archive/review.md)
+提示词归档 · [原首页提示词](archive/gene0.md) · [笔记生成提示词](archive/generate.md) · [审阅提示词](archive/review.md)
